@@ -14,6 +14,12 @@
         "2": {
             "name": "Cessna 172 Skyhawk",
             "liveries": [
+                {
+                    "name": "D-ELHN",
+                    "texture": ["https://i.ibb.co/nN2X0ydK/C172-D-ELHN.png"
+                    ],
+                    "credits": "Myklischa"
+                }
             ],
             "labels": [
                 "Texture"
